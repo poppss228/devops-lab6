@@ -1,3 +1,4 @@
+// Переводить тривалість у секунди.
 const ms = require('ms');
 
 function seconds(duration) {
